@@ -1,0 +1,26 @@
+# Compiled class files
+*.class
+
+# Build output directories
+/out/
+/build/
+/target/
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+*.iws
+
+# Log files
+*.log
+
+# Operating System files
+.DS_Store
+Thumbs.db
